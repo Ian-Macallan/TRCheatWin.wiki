@@ -10,4 +10,7 @@ Then I made a Windows version.
 Now there is only a Windows Version that handles savegames for Tombraider 1 to 5 including Tombraider remastered
 and TR4 customs levels.
 
+Binaries are available at : https://github.com/Ian-Macallan/TRCheatWin/tree/main/Binaries
+or https://www.macallan.org/ for the latest version.
+
 Macallan
