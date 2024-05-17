@@ -5,7 +5,7 @@ At this time I was stuck in TR1 and I need a solution.
 So I Write a TMBCHEAT.C to grab guns. Followed by a TUBCHEAT, TR2CHEAT and TR3CHEAT.
 It was DOS programs.
 
-Then I made a Windows version.
+Then I made a Windows version in 1998 : TR3CHEATWIN.
 
 Now there is only a Windows Version that handles savegames for Tombraider 1 to 5 including Tombraider remastered
 and TR4 customs levels.
