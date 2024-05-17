@@ -5,7 +5,7 @@ Welcome to the TRCheatWin wiki!
 TRCheatWin is an old project started in 1997.
 At this time I was stuck in TR1 and I need a solution.
 So I Write a TMBCHEAT.C to grab guns. Followed by a TUBCHEAT, TR2CHEAT and TR3CHEAT.
-It was DOS programs.
+It was DOS programs published on newsgroups.
 
 Then I made a Windows version in 1998 : TR3CHEATWIN.
 
