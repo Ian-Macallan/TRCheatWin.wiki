@@ -10,7 +10,8 @@ It was DOS programs published on newsgroups.
 Then I made a Windows version in 1998 : TR3CHEATWIN.
 
 Now there is only a Windows Version that handles savegames for Tombraider 1 to 5 including Tombraider remastered
-and TR4 customs levels from Tombraider Level Editor and Tombraider Next Generation.
+and TR4 customs levels from Tombraider Level Editor (TRLE) and Tombraider Next Generation (TRNG) that can be downloaded
+at [http](https://www.trle.net/) or https://trcustoms.org/.
 
 Binaries are available at : https://github.com/Ian-Macallan/TRCheatWin/tree/main/Binaries
 or https://www.macallan.org/ for the latest version.
