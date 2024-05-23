@@ -13,7 +13,7 @@ Now there is only a Windows Version that handles savegames for Tombraider 1 to 5
 and TR4 customs levels from Tombraider Level Editor (TRLE) and Tombraider Next Generation (TRNG) that can be downloaded
 at [https://www.trle.net/](https://www.trle.net/) or [https://trcustoms.org/](https://trcustoms.org/).
 
-Binaries are available at : https://github.com/Ian-Macallan/TRCheatWin/tree/main/Binaries
+Binaries are available in Github : [github.com/Ian-Macallan/TRCheatWin/releases](https://github.com/Ian-Macallan/TRCheatWin/releases)
 or [https://www.macallan.org/](https://www.macallan.org/) for the latest version.
 
 Macallan
