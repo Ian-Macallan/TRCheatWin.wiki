@@ -5,9 +5,6 @@ This Program can modify savegames files from :
 - Tombraider IV The Last Revelation, IV Times Exclusive and
 - Tombraider V Chronicles and
 - Tombraider Remastered 1 2 3.
-The executable for x86 is TRCheatWin.zip.
-The executable for x64 is TRCheatWinx64.zip
-For the both versions you will need Visual Sudio Redistribuable
 
 The features are :
 - Getting all guns and ammos, life pak, flares,
@@ -19,7 +16,10 @@ The features are :
 
 Latest Binaries build on github are available in Release :
 [http://github.com/Ian-Macallan/TRCheatWin/releases](https://github.com/Ian-Macallan/TRCheatWin/releases)
-or at [https://www.macallan.org/](https://www.macallan.org)
+compiled with github VS2022
+or at [https://www.macallan.org/](https://www.macallan.org) compiled with VSD2012
+
+For the both versions you will need Visual Sudio Redistribuable (vs2022 or vs2012).
 
 ## Tombraider Remastered
 
