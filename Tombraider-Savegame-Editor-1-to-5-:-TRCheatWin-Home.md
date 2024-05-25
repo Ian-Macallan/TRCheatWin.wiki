@@ -1,6 +1,4 @@
-# Tombraider Savegame Editor 1 to 5 : TRCheatWin
-
-Welcome to the TRCheatWin wiki!
+Welcome to the Tombraider Savegame Editor 1 to 5 : TRCheatWin wiki!
 
 TRCheatWin is an old project started in 1997.
 At this time I was stuck in TR1 and I need a solution.
