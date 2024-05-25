@@ -1,11 +1,12 @@
-Welcome to the Tombraider Savegame Editor 1 to 5 : TRCheatWin wiki!
+# Welcome to the Tombraider Savegame Editor 1 to 5 : TRCheatWin wiki!
 
+## Historical :
 TRCheatWin is an old project started in 1997.
 At this time I was stuck in TR1 and I need a solution.
 So I Write a TMBCHEAT.C to grab guns. Followed by a TUBCHEAT, TR2CHEAT and TR3CHEAT.
 It was DOS programs published on newsgroups.
 
-Then I made a Windows version in 1998 : TR3CHEATWIN.
+Then I made a Windows version in 1998 : TR3CHEATWIN (with visual studio 98 !!!).
 
 Now there is only a Windows Version that handles savegames for Tombraider 1 to 5 including Tombraider remastered
 and TR4 customs levels from Tombraider Level Editor (TRLE) and Tombraider Next Generation (TRNG) that can be downloaded
