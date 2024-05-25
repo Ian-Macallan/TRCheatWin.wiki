@@ -16,8 +16,8 @@ The features are :
 
 Latest Binaries build on github are available in Release :
 [http://github.com/Ian-Macallan/TRCheatWin/releases](https://github.com/Ian-Macallan/TRCheatWin/releases)
-compiled with github VS2022
-or at [https://www.macallan.org/](https://www.macallan.org) compiled with VSD2012
+compiled with github Visual Studio 2022
+or at [https://www.macallan.org/](https://www.macallan.org) compiled with Visual Studio 2012
 
 For the both versions you will need Visual Sudio Redistribuable (vs2022 or vs2012).
 
