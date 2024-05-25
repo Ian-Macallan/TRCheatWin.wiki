@@ -16,11 +16,11 @@ at [https://www.trle.net/](https://www.trle.net/) or [https://trcustoms.org/](ht
 Binaries are available in Github : [github.com/Ian-Macallan/TRCheatWin/releases](https://github.com/Ian-Macallan/TRCheatWin/releases)
 or [https://www.macallan.org/](https://www.macallan.org/) for the latest version.
 
-See [TRCheatWin](https://github.com/Ian-Macallan/TRCheatWin/wiki/Tombraider-Savegame-Editor-1-to-5-TRCheatWin)
-
 ## Features
 The main advantage is to handle guns, ammos, secrets, air, life, objects (puzzles, keys, pickups)
-and the position editor with full maps.
+and a unique position editor with maps of levels.
 
+See [TRCheatWin](https://github.com/Ian-Macallan/TRCheatWin/wiki/Tombraider-Savegame-Editor-1-to-5-TRCheatWin)
+for screenshots.
 
 Macallan
