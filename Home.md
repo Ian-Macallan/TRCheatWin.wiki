@@ -89,6 +89,14 @@ And for TR4 / TR5 Editions.
 
 ![TRCheatWin5](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin5.png)
 
+With Customized Tooltips
+
+![TRCheatWinT4](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWinT4.png)
+
+And Customized Menus
+
+![TRCheatWinM4](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWinM4.png)
+
 ## Settings
 
 Settings are stored on TRCheatWin.ini (the same name for x64 and x86 version).
