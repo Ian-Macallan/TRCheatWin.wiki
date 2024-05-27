@@ -27,22 +27,22 @@ For the both versions you will need Visual Sudio Redistribuable (vs2022 or vs201
 
 For Tombraider Remastered Edition all stuff is in the same page (First Tab) :
 
-![TRCheatWin](https://github.com/Ian-Macallan/TRCheatWin/blob/115a445e48f7a0d30b683d1b8dbd34e619ad5a6c/Pictures/TRCheatWin.png)
+![TRCheatWin](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin.png)
 
 If you use only Remastered you can launch TRCheatWin -r
 
 On Remastered Edition you can export / import / delete one save slot.
 
-![TRCheatWin6](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin6.png)
+![TRCheatWin6](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin6.png)
 
 ### Position Editor
 There is a position editor for all Tombraider included.
 
-![example](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin7.png)
+![example](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin7.png)
 
 That shows the map for each level.
 
-![TRCheatWin8](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin8.png)
+![TRCheatWin8](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin8.png)
 
 
 ## Tombraider Standard
@@ -50,44 +50,44 @@ That shows the map for each level.
 The other Tabs are for Standard Tombraider 1 to 5 including gold edition and custom edition.
 If you use only Standard Edition you can launch TRCheatWin -s
 
-![TRCheatWin1](https://github.com/Ian-Macallan/TRCheatWin/blob/7535b79f4294ae836c456b53d0f460c989d0bb7e/Pictures/TRCheatWin1.png)
+![TRCheatWin1](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin1.png)
 
 You can have a dark background (modify the TRCheatWin.ini). And it works for TR4 Custom levels.
 A good example of subclassing MFC Objects.
 
-![TRCheatWinCus](https://github.com/Ian-Macallan/TRCheatWin/blob/c29e2a1d332d53b8b687562deb4dce8af7a6094b/Pictures/TRCheatWinCus.png)
+![TRCheatWinCus](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWinCus.png)
 
 ### Position Editor
 You can see the map of the level from above.
 
-![TRCheatWinCusMap](https://github.com/Ian-Macallan/TRCheatWin/blob/c29e2a1d332d53b8b687562deb4dce8af7a6094b/Pictures/TRCheatWinCusMap.png)
+![TRCheatWinCusMap](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWinCusMap.png)
 
 And vertical view from each direction.
-![TRCheatWinCusMapVert](https://github.com/Ian-Macallan/TRCheatWin/blob/c29e2a1d332d53b8b687562deb4dce8af7a6094b/Pictures/TRCheatWinCusMapVert.png)
+![TRCheatWinCusMapVert](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWinCusMapVert.png)
 
 ### Air / Health / Medipak
 You can modify air / flares / medipak and health when available
 
-![TRCheatWin2a](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin2a.png)
+![TRCheatWin2a](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin2a.png)
 
 ### Guns
 Add Guns :
 
-![TRCheatWin2](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin2.png)
+![TRCheatWin2](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin2.png)
 
 ### Ammos
 Ammos :
 
-![TRCheatWin3](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin3.png)
+![TRCheatWin3](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin3.png)
 
 ### Objects
 Keys and other objects for TR 1 to TR 3 Standard Edition:
 
-![TRCheatWin4](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin4.png)
+![TRCheatWin4](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin4.png)
 
 And for TR4 / TR5 Editions.
 
-![TRCheatWin5](https://github.com/Ian-Macallan/TRCheatWin/blob/ccbbc8ec8dd1ab657f42c5469ed84f5aa23e84db/Pictures/TRCheatWin5.png)
+![TRCheatWin5](https://github.com/Ian-Macallan/TRCheatWin/blob/main/Pictures/TRCheatWin5.png)
 
 With Customized Tooltips
 
