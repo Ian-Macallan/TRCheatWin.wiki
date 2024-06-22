@@ -1,4 +1,4 @@
-# Tombraider Savegame Editor - TRCHEATWIN
+# Tomb Raider Save Game Editor - TRCHEATWIN
 
 This Program can modify savegames files from :
 - Tombraider I, Unfinished Business,
