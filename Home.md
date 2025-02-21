@@ -7,7 +7,7 @@ This Program can modify savegames files from :
 - Tombraider IV The Last Revelation, IV Times Exclusive and
 - Tombraider V Chronicles and
 - Tombraider Remastered 1 2 3.
-- Tombraider Remastered 4 5 (in progress). 
+- Tombraider Remastered 4 5. 
 
 The features are :
 - Getting all guns and ammos, life pak, flares,
